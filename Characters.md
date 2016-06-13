@@ -20,7 +20,7 @@ Smoke Potion (ep12),
 Stink bubbles (ep12),
 Summoning a Chaosahn black hole (book7, *Gravitational fields*) (ep12)
 
-**History**: 
+**History**:
 
 Pepper was raised in an orphanage at Squirrel's End. At an early age she showed an aptitude for magic and was enrolled in the Hippiah school of magic. While she excelled at magic she also excelled at driving her instructors batty with various traps, potions, and other hijinks. When her instructors insisted she make vegetables grow and taste goood she would instead make them iridescent and taste like soap.
 
@@ -121,7 +121,7 @@ Saffron demonstrated an aptitude for magic at an early age. When she was 6 she m
 * **Episode**: ep11
 * **Known potion/Spell**: Transformation into a bat (ep11)
 
-**History**: 
+**History**:
 
 Cumin started off as an apprentice of Thyme. Despite being in her sixties and an accomplished witch she still suffers under the apprentice relationship; being bossed around almost instinctively by the older witch. Cumin's specialty is creating potions and teaches Pepper how to craft potent potions. Perhaps the reason Pepper creates potions over other means of incantation relates to how approachable Cumin is compared to the remaining witches of Chaosah.
 
@@ -143,3 +143,17 @@ Cumin started off as an apprentice of Thyme. Despite being in her sixties and an
 * **Age**: Unknown
 * **Episode**: ep16
 * **Description**: The Sage is the great and wise teacher of Hereva. Located in the hot springs of Hereva The Sage dispenses wisdom to those who seek it. He sits in the hot springs, and speaks his wisdom to anyone who will hear. Those who understand the message of The Sage (and have the ability to stay in the water long enough without pruning) can truly say they have received his wisdom. Many who made the trek to see The Sage report the only wisdom they received was sounds of contentment and a promise that he will teach them when he gets out of the bath. Few have seen The Sage outside of his bath, and fewer still speak openly of his wisdom. As a result The Sage spends most of his time alone in the bath sighing with contentment; his wisdom unheard and unheeded.
+
+# Asra (Or Mint)
+
+* **Age**: 14
+* **Magic**: Chaosah
+* **Place**: Chidike
+* **Theme**: Other worlds, mystic, ghost, life, regeneration, grow, energy.
+* **Motivations**: To make the citizens of Hereva pay for all her suffering.
+* **Family**: Adoptive Father.
+* **Clothing**: Asra wears a Cape and a Headband
+* **Episode**: ep06, ep09, ep13
+* **Known potion/Spell**: Summoning three demons of Chaosah.
+* **Description**: Mint was born as a clone of the youngest practicing Chaosah Witch of Hereva, she is considered the most powerful witch of Chaosah in the lands of Chidike, her rise to power as the leader of the royal guard worried many people, but her creator assured them that there was reason to be worried, people still treat Mint and her personal crusade with skepticism, while a anti-herevian sentiment was building up in the early days, people later realised that Mint was only going to bring them problems.
+Mint was originally refused by society of Chidike and called a "Failed experiment" due to her intial lack of skill in the magic of Chaosah even if she was promised to be "the definitive Chaosah witch that Chidike needed", after years of Self-Exile and training Mint came back with a power unheard of until that time, she also renamed herself to Asra, due to her initial rejection Asra blamed Hereva and specially Pepper for all of her issues.
